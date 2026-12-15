@@ -1,0 +1,78 @@
+DESIG_TYPE,DESIG_ENG,IUCN_CAT,strict,n_polygons
+National,Forest Reserve,Not Reported,False,1032
+National,National Park,II,True,79
+International,Wetland of International Importance (Ramsar Site),Not Reported,False,32
+International,World Heritage Site (natural or mixed),Not Applicable,False,14
+National,Game Management Area,VI,False,13
+National,National park,II,True,13
+National,Nature reserve,Not Reported,False,11
+National,Game Reserve,VI,False,11
+National,Hunting Area,VI,False,11
+National,Aquatic reserve,Not Reported,False,11
+International,UNESCO-MAB Biosphere Reserve,Not Applicable,False,11
+National,Faunal Reserve,IV,True,10
+National,Historic site,Not Reported,False,9
+National,Marine park,Not Reported,False,9
+National,Wildlife Reserve,IV,True,8
+National,Hunting Area,Not Reported,False,8
+National,Game Reserve,IV,True,8
+National,Wildlife Reserve,III,True,8
+National,National Park,Not Reported,True,8
+National,Wildlife Sanctuary,IV,True,8
+National,Game Reserve,Not Reported,False,6
+International,Wetland of International Importance (Ramsar Site),II,False,5
+National,Nature reserve,Ib,True,5
+International,Wetland of International Importance (Ramsar Site),IV,False,5
+National,National Park,IV,True,4
+National,Classified Forest,Not Reported,False,4
+National,Wildlife Sanctuary,VI,False,4
+National,Forest Plantation,Not Reported,False,3
+International,Wetland of International Importance (Ramsar Site),VI,False,3
+National,Nature reserve,IV,True,3
+National,Protected Landscape,Not Reported,False,3
+National,Game controlled area,Not Reported,False,3
+National,Wildlife Management Area,Not Reported,False,2
+National,Biosphere Reserve,Not Reported,False,2
+National,Nature Monument,III,True,2
+National,Natural Monument,III,True,2
+National,Nature Forest Reserve,Not Reported,False,2
+National,Game controlled area,VI,False,2
+National,Hunting Area,IV,True,2
+National,Hunting area,VI,False,2
+National,Game Management Area,Not Reported,False,2
+National,Scientific Reserve,Not Reported,False,2
+National,Community Marine Reserve,VI,False,2
+National,Community Wildlife Management Area,VI,False,2
+National,Community Reserve,Not Reported,False,2
+National,Open area,Not Reported,False,2
+National,Biosphere Reserve,Ia,True,1
+National,Arboretum,Not Reported,False,1
+International,Wetland of International Importance (Ramsar Site),V,False,1
+National,Bird Sanctuary,IV,True,1
+National,Integral hunting reserve,IV,True,1
+National,Hunting reserve,Not Reported,False,1
+National,Integral Nature Reserve,IV,True,1
+National,Faunal reserve,Not Reported,False,1
+National,Faunal reserve,IV,True,1
+National,Community Forest,Not Reported,False,1
+National,Community Reserve,VI,False,1
+National,Hunting Area,II,True,1
+National,Flora Sanctuary,IV,True,1
+National,Forest Reserve,II,True,1
+National,Forest Reserve,VI,False,1
+National,Integral Nature Reserve,Ia,True,1
+National,Presidential reserve,Not Reported,False,1
+National,Primate Nature Reserve,Not Reported,False,1
+National,Nature reserve,VI,False,1
+National,Nature reserve,V,False,1
+National,Nature Reserve,Not Reported,False,1
+National,Nature sanctuary,Not Reported,False,1
+National,Private Reserve,IV,True,1
+National,Wildlife Reserve,II,True,1
+National,Strict Hunting Reserve,Not Reported,False,1
+National,Special Reserve,VI,False,1
+National,Scientific Reserve,Ib,True,1
+National,Wildlife Reserve,Not Reported,False,1
+National,Wildlife Reserve,Ib,True,1
+National,Wildlife Reserve,VI,False,1
+National,Wildlife Sanctuary,Not Reported,False,1

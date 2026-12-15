@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Road recency matters: forest loss concentrates along newly built roads in the Congo Basin (code)"
+license: MIT
+authors:
+  - family-names: Cretois
+    given-names: Benjamin
+    affiliation: Norwegian Institute for Nature Research (NINA)
+  - family-names: Czúcz
+    given-names: Bálint
+    affiliation: Norwegian Institute for Nature Research (NINA)
+  - family-names: Arévalo
+    given-names: Paulo
+    affiliation: TerrAdapt
+  - family-names: Singh
+    given-names: Geethen
+    affiliation: Norwegian Institute for Nature Research (NINA)
+  - family-names: Venter
+    given-names: Zander
+    affiliation: Norwegian Institute for Nature Research (NINA)
+preferred-citation:
+  type: article
+  title: "Road recency matters: forest loss concentrates along newly built roads in the Congo Basin"
+  authors:
+    - family-names: Cretois
+      given-names: Benjamin
+    - family-names: Czúcz
+      given-names: Bálint
+    - family-names: Arévalo
+      given-names: Paulo
+    - family-names: Singh
+      given-names: Geethen
+    - family-names: Venter
+      given-names: Zander
+  status: submitted

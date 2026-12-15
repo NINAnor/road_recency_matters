@@ -1,0 +1,2 @@
+morans_I,expected_I,z_score,p_sim,p_norm,n_networks,knn_k,n_permutations
+0.3052902429006547,-1.6255933415696728e-05,160.43214789017836,0.001,0.0,61517,8,999

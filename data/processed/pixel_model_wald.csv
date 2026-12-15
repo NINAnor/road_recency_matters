@@ -1,0 +1,12 @@
+term,chi2,df,pvalue
+Intercept,2081.05771097903,1,0.0
+"C(road_category, Treatment('static'))",1313.907119944744,3,1.4133398097044324e-284
+"C(ring_label, Treatment('30-100m'))",600.1743697449883,5,1.854366280012263e-127
+"C(land_status, Treatment('undesignated'))",21.94031608266561,2,1.7207623573370447e-05
+"C(tmf_class_3, Treatment('intact'))",504.6287135513684,1,9.35114584157408e-112
+"C(road_category, Treatment('static')):C(ring_label, Treatment('30-100m'))",2435.4084574210215,15,0.0
+"C(road_category, Treatment('static')):C(land_status, Treatment('undesignated'))",13.61549057928361,6,0.03423902693695598
+"C(ring_label, Treatment('30-100m')):C(land_status, Treatment('undesignated'))",246.67141389606593,10,2.7184767780157386e-47
+slope,103.28697097416173,1,2.8995393221281924e-24
+np.log(road_age),49.397571775053414,1,2.0900418700336223e-12
+np.log1p(dist_to_settlement_net),4516.264154333339,1,0.0

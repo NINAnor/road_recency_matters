@@ -1,0 +1,29 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ruff_cache/
+.opencode/
+
+# Secrets
+config.local.yaml
+.env
+
+# Data: keep raw/large files out, push result tables only
+/data/*
+!/data/processed/
+/data/processed/*
+!/data/processed/*.csv
+
+# Generated figures
+/figures/
+
+# Manuscript drafts and private notes
+deforestation_paper.md
+/docs/
+PAPER.md
+INFERENCE_ISSUES.md
+ARCHIVE/
+tmp/
+*.log
